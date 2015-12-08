@@ -8,12 +8,12 @@ This app allows users to input appointment, set recurring events (birthdays, ann
 # Features
 
 ### 1. REGISTRATION
-<img align="left" src="https://github.com/MooncakeMonster/FetchProject/blob/master/app/src/main/res/images/register.jpg" width="300"><br/><br/><br/><br/><br/><br/>
+<img align="left" src="https://github.com/MooncakeMonster/FetchProject/blob/master/app/src/main/res/images/register.jpg" width="300"><br/><br/><br/><br/><br/><br/><br/><br/>
  Users have to register account before using Fetch. Username must contain at least 5 characters and password must contain at least one character with uppercase, lowercase with at least 1 digit
 <br/>
 
 <br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>
 
 ### 2. LOGIN  
-<img align="left" src="https://github.com/MooncakeMonster/FetchProject/blob/master/app/src/main/res/images/login.jpg" width="300"><br/><br/><br/><br/><br/><br/>
+<img align="left" src="https://github.com/MooncakeMonster/FetchProject/blob/master/app/src/main/res/images/login.jpg" width="300"><br/><br/><br/><br/><br/><br/><br/><br/>
  Users can login to Fetch by entering their username and password.

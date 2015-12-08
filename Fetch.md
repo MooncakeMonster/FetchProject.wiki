@@ -35,7 +35,7 @@ User may access Fetch’s capability through the navigation menu:<br/>
 
 ### 4. CALENDAR
 -
-<img align="left" src="https://github.com/MooncakeMonster/FetchProject/blob/master/app/src/main/res/images/calendar.jpg" width="300"><br/><br/><br/><br/><br/>
+<img align="left" src="https://github.com/MooncakeMonster/FetchProject/blob/master/app/src/main/res/images/calendar.jpg" width="300"><br/><br/><br/><br/><br/><br/>
 
  The circles under each date to show the number of events that day (the colours are chosen by the user when they create event). There is a list of events under the calendar to show the event details for the selected date. Users can double tap on the date to create a new event. Users can also tap the row of list to view or edit the selected event.
 
@@ -51,7 +51,7 @@ User may access Fetch’s capability through the navigation menu:<br/>
 
 ### 6. EVENT LIST
 -
-<img align="left" src="https://github.com/MooncakeMonster/FetchProject/blob/master/app/src/main/res/images/events.jpg" width="300"><br/><br/><br/><br/><br/><br/><br/><br/>
+<img align="left" src="https://github.com/MooncakeMonster/FetchProject/blob/master/app/src/main/res/images/events.jpg" width="300"><br/><br/><br/><br/><br/><br/>
 
  The event list displays all the events created by users as a list.<br/> 
  _Edit event_ button allows users to view/edit events. <br/>

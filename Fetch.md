@@ -47,7 +47,7 @@ User may access Fetch’s capability through the navigation menu:<br/>
 
  Users must provide title and location to create event. Users can set recurring event and set alarm for events reminder. The party bear button allows users to select a colour for the event.
  
-<br/><br/><br/><br/><br/><br/><br/><br/><br/>
+<br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>
 
 ### 6. EVENT LIST
 -
@@ -59,7 +59,7 @@ User may access Fetch’s capability through the navigation menu:<br/>
  _Delete button_ allows users to delete events.<br/>
  _‘+’_ float button on bottom right of the screen to allow users to create a new event<br/>
 
-<br/><br/><br/><br/><br/><br/>
+<br/><br/><br/><br/><br/><br/><br/><br/>
 
 ### 7. FRIEND LIST
 -
@@ -67,7 +67,7 @@ User may access Fetch’s capability through the navigation menu:<br/>
 
  Users must add friend’s username (“+” button on the bottom right of the screen). Note that Users will not be able to add invalid username (Fetch will check though database if there is such username exist). Friend must accept the user’s friend request in order for the user to send the target friend a voting request. Note that when friend request is sent, the user will not be able to see the friend’s picture until friend has accepted his/her friend request to protect the users privacy. Users can tap on each friend to check the notifications received by friend as shown in the next image.
 
-<br/><br/><br/><br/><br/><br/><br/><br/><br/>
+<br/><br/><br/><br/><br/><br/><br/>
 
 ### 8. FRIEND NOTIFICATIONS
 -
@@ -99,7 +99,7 @@ User may access Fetch’s capability through the navigation menu:<br/>
 
  User will be able to invite his/her friends to events created. User will select several options/time slot through the “Insert Option” button. Note that user will be allowed to edit the date and time, as well as delete options before sending out these options to friends for vote.
 
-<br/><br/><br/><br/><br/><br/><br/><br/><br/>
+<br/><br/><br/><br/><br/><br/><br/><br/>
 
 ### 12. VOTING RESULT
 -
@@ -108,7 +108,7 @@ User may access Fetch’s capability through the navigation menu:<br/>
  Voting result collates the date and time options picked by friends. It shows how many friends had cast votes for each event. If an event date and time is confirmed, it will be shown (refer to the event “Work Party”). Users can send reminder button to send reminder to friends that has not cast their votes yet. There is attendance button to show friends that had confirmed they can make it for event. It also allow users to sort the list by event name, highest number of votes on top or recent date on top.
 
 
-<br/><br/><br/><br/><br/><br/><br/><br/><br/>
+<br/><br/><br/><br/><br/><br/><br/>
 
 ### 13. INDIVIDUAL EVENT VOTING RESULT
 -
@@ -119,7 +119,7 @@ _Can make it button_ to show the list of participants that had selected this opt
 _Cannot make it_ button to show the list of participants that did not select this option</br>
 _Reject voting_ button to show the list of participants that has rejected voting.</br>
 
-<br/><br/><br/><br/><br/><br/><br/><br/><br/>
+<br/><br/><br/><br/><br/><br/><br/>
 
 ### 14. CONFIRM DATE AND TIME
 -

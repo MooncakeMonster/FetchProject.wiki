@@ -115,8 +115,8 @@ User may access Fetch’s capability through the navigation menu:<br/>
 <img align="left" src="https://github.com/MooncakeMonster/FetchProject/blob/master/app/src/main/res/images/eventVotingResult.jpg" width="300"><br/><br/><br/><br/><br/><br/><br/><br/>
 
  Users can show the total number of participants that voted for each options:</br>
-_Can make it button_ to show the list of participants that had selected this option</br>
-_Cannot make it_ button to show the list of participants that did not select this option</br>
+_Can make it button_ to show the list of participants that had selected this option, </br>
+_Cannot make it_ button to show the list of participants that did not select this option, </br>
 _Reject voting_ button to show the list of participants that has rejected voting.</br>
 
 <br/><br/><br/><br/><br/><br/><br/><br/>

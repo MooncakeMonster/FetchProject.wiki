@@ -17,3 +17,18 @@ This app allows users to input appointment, set recurring events (birthdays, ann
 ### 2. LOGIN  
 <img align="left" src="https://github.com/MooncakeMonster/FetchProject/blob/master/app/src/main/res/images/login.jpg" width="300"><br/><br/><br/><br/><br/><br/><br/><br/>
  Users can login to Fetch by entering their username and password.
+
+
+### 3. NAVIGATION MENU
+<img align="left" src="https://github.com/MooncakeMonster/FetchProject/blob/master/app/src/main/res/images/navigation.jpg" width="300"><br/><br/><br/><br/><br/><br/><br/><br/>
+
+User may access Fetch’s capability through the navigation menu:
+
+**Calendar:** Allow user to create and view events created
+**Events:** Retrieves all events created, editing and deletion of events, as well as voting activity.
+**Friend List:** View/Add/Delete friends
+**Notification:** Show list of notifications received by user
+**Voting Results:** Displays the date and time options friends selected
+
+**Import ICS File:** Allow users to import appointments from ICS file
+**Import Facebook Events:** Allow users to import Facebook events users will be attending.

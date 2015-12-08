@@ -83,7 +83,7 @@ User may access Fetch’s capability through the navigation menu:<br/>
 
 ### 9. NOTIFICATION ALERT
 -
-<img align="left" src="https://github.com/MooncakeMonster/FetchProject/blob/master/app/src/main/res/images/notificationAlert.jpg" width="300"><br/><br/><br/><br/><br/><br/><br/><br/>
+<img align="left" src="https://github.com/MooncakeMonster/FetchProject/blob/master/app/src/main/res/images/notificationAlert.jpg" width="300"><br/><br/><br/><br/><br/><br/><br/><br/><br/>
 
  Users will be able to receive notification alerts from Fetch.
 

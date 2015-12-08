@@ -8,7 +8,7 @@ This app allows users to input appointment, set recurring events (birthdays, ann
 <img align="left" src="https://github.com/MooncakeMonster/FetchProject/blob/master/app/src/main/res/images/register.jpg" width="300"><br/><br/><br/><br/><br/><br/><br/><br/>
  Users have to register account before using Fetch. Username must contain at least 5 characters and password must contain at least one character with uppercase, lowercase with at least 1 digit
 
-<br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>
+<br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>
 
 ### 2. LOGIN  
 -
@@ -59,11 +59,11 @@ User may access Fetch’s capability through the navigation menu:<br/>
  _Delete button_ allows users to delete events.<br/>
  _‘+’_ float button on bottom right of the screen to allow users to create a new event<br/>
 
-<br/><br/><br/><br/><br/><br/><br/><br/><br/>
+<br/><br/><br/><br/><br/>
 
 ### 7. FRIEND LIST
 -
-<img align="left" src="https://github.com/MooncakeMonster/FetchProject/blob/master/app/src/main/res/images/friendlist.jpg" width="300"><br/><br/><br/><br/><br/><br/><br/><br/>
+<img align="left" src="https://github.com/MooncakeMonster/FetchProject/blob/master/app/src/main/res/images/friendlist.jpg" width="300"><br/><br/><br/><br/>
 
  Users must add friend’s username (“+” button on the bottom right of the screen). Note that Users will not be able to add invalid username (Fetch will check though database if there is such username exist). Friend must accept the user’s friend request in order for the user to send the target friend a voting request. Note that when friend request is sent, the user will not be able to see the friend’s picture until friend has accepted his/her friend request to protect the users privacy. Users can tap on each friend to check the notifications received by friend as shown in the next image.
 

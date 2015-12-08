@@ -21,7 +21,7 @@ This app allows users to input appointment, set recurring events (birthdays, ann
 <br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>
 
 ### 3. NAVIGATION MENU
-<img align="left" src="https://github.com/MooncakeMonster/FetchProject/blob/master/app/src/main/res/images/navigation.jpg" width="300"><br/><br/><br/><br/><br/><br/>
+<img align="left" src="https://github.com/MooncakeMonster/FetchProject/blob/master/app/src/main/res/images/navigation.jpg" width="300"><br/><br/><br/>
 
 User may access Fetch’s capability through the navigation menu:
 

@@ -107,7 +107,7 @@ User may access Fetch’s capability through the navigation menu:<br/>
 
 ### 12. VOTING RESULT
 -
-<img align="left" src="https://github.com/MooncakeMonster/FetchProject/blob/master/app/src/main/res/images/votingResult.jpg" width="300"><br/><br/><br/><br/><br/><br/><br/><br/>
+<img align="left" src="https://github.com/MooncakeMonster/FetchProject/blob/master/app/src/main/res/images/votingResult.jpg" width="300"><br/><br/><br/><br/><br/><br/>
 
  Voting result collates the date and time options picked by friends. It shows how many friends had cast votes for each event. If an event date and time is confirmed, it will be shown (refer to the event “Work Party”). Users can send reminder button to send reminder to friends that has not cast their votes yet. There is attendance button to show friends that had confirmed they can make it for event. It also allow users to sort the list by event name, highest number of votes on top or recent date on top.
 

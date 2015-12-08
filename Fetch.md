@@ -25,7 +25,7 @@ This app allows users to input appointment, set recurring events (birthdays, ann
 
 User may access Fetch’s capability through the navigation menu:
 
- * _Calendar:_ Allow user to create and view events created
+⋅⋅⋅ _Calendar:_ Allow user to create and view events created
  * _Events:_ Retrieves all events created, editing and deletion of events, as well as voting activity.
  * _Friend List:_ View/Add/Delete friends
  * _Notification:_ Show list of notifications received by user

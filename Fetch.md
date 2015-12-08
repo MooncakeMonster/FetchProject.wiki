@@ -32,7 +32,7 @@ User may access Fetch’s capability through the navigation menu:<br/>
  _Import ICS File:_ Allow users to import appointments from ICS file<br/>
  _Import Facebook Events:_ Allow users to import Facebook events users will be attending.
 
-<br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>
+<br/><br/><br/><br/><br/><br/><br/><br/><br/>
 
 ### 3. CALENDAR
 <img align="left" src="https://github.com/MooncakeMonster/FetchProject/blob/master/app/src/main/res/images/calendar.jpg" width="300"><br/><br/><br/><br/><br/>

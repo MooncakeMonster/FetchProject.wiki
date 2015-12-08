@@ -34,7 +34,15 @@ User may access Fetch’s capability through the navigation menu:<br/>
 
 <br/><br/><br/><br/><br/><br/><br/><br/><br/>
 
-### 3. CALENDAR
+### 4. CALENDAR
 <img align="left" src="https://github.com/MooncakeMonster/FetchProject/blob/master/app/src/main/res/images/calendar.jpg" width="300"><br/><br/><br/><br/><br/>
 
  The circles under each date to show the number of events that day (the colours are chosen by the user when they create event). There is a list of events under the calendar to show the event details for the selected date. Users can double tap on the date to create a new event. Users can also tap the row of list to view or edit the selected event.
+
+<br/><br/><br/><br/><br/><br/><br/><br/><br/>
+
+### 5. CREATE EVENT
+<img align="left" src="https://github.com/MooncakeMonster/FetchProject/blob/master/app/src/main/res/images/createEvent.jpg" width="300"><br/><br/><br/><br/><br/><br/><br/><br/>
+
+ Users must provide title and location to create event. Users can set recurring event and set alarm for events reminder. The party bear button allows users to select a colour for the event.
+ 

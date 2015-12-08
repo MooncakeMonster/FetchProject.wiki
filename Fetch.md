@@ -1,4 +1,5 @@
 # Home
+---
 
 Fetch is a personalised scheduler that stores all your appointment and to-do. Most of us have the experience of having to go back and forth between friends when trying to schedule for an outing (e.g. who is able to make it, when is the most optimal date where most, if not all, can attend). As a personalised scheduler, Fetch will have access to the necessary data to find the most optimal date where everyone can meet for an outing.
 
@@ -6,8 +7,9 @@ This app allows users to input appointment, set recurring events (birthdays, ann
 
 
 # Features
+---
 
 ## 1. LOGIN  
 <img align="left" src="https://github.com/MooncakeMonster/FetchProject/blob/master/app/src/main/res/images/login.jpg" width="300"> 
-> * Users just have to login Fetch by entering their username and password. 
-> * Database will check if the username and password are valid.
+* Users just have to login Fetch by entering their username and password. 
+* Database will check if the username and password are valid.

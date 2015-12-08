@@ -18,6 +18,7 @@ This app allows users to input appointment, set recurring events (birthdays, ann
 <img align="left" src="https://github.com/MooncakeMonster/FetchProject/blob/master/app/src/main/res/images/login.jpg" width="300"><br/><br/><br/><br/><br/><br/><br/><br/>
  Users can login to Fetch by entering their username and password.
 
+<br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>
 
 ### 3. NAVIGATION MENU
 <img align="left" src="https://github.com/MooncakeMonster/FetchProject/blob/master/app/src/main/res/images/navigation.jpg" width="300"><br/><br/><br/><br/><br/><br/><br/><br/>

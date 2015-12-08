@@ -25,11 +25,10 @@ This app allows users to input appointment, set recurring events (birthdays, ann
 
 User may access Fetch’s capability through the navigation menu:
 
-* **Calendar:** Allow user to create and view events created
-* **Events:** Retrieves all events created, editing and deletion of events, as well as voting activity.
-* **Friend List:** View/Add/Delete friends
-* **Notification:** Show list of notifications received by user
-* **Voting Results:** Displays the date and time options friends selected
-
-* **Import ICS File:** Allow users to import appointments from ICS file
-* **Import Facebook Events:** Allow users to import Facebook events users will be attending.
+* _Calendar:_ Allow user to create and view events created
+* _Events:_ Retrieves all events created, editing and deletion of events, as well as voting activity.
+* _Friend List:_ View/Add/Delete friends
+* _Notification:_ Show list of notifications received by user
+* _Voting Results:_ Displays the date and time options friends selected
+* _Import ICS File:_ Allow users to import appointments from ICS file
+* _Import Facebook Events:_ Allow users to import Facebook events users will be attending.

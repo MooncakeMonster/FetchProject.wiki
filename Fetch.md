@@ -59,7 +59,7 @@ User may access Fetch’s capability through the navigation menu:<br/>
  _Delete button_ allows users to delete events.<br/>
  _‘+’_ float button on bottom right of the screen to allow users to create a new event<br/>
 
-<br/><br/><br/><br/><br/>
+<br/><br/><br/><br/><br/><br/>
 
 ### 7. FRIEND LIST
 -

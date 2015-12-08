@@ -11,7 +11,6 @@ This app allows users to input appointment, set recurring events (birthdays, ann
 <img align="left" src="https://github.com/MooncakeMonster/FetchProject/blob/master/app/src/main/res/images/register.jpg" width="300"><br/><br/><br/><br/><br/><br/><br/><br/>
  Users have to register account before using Fetch. Username must contain at least 5 characters and password must contain at least one character with uppercase, lowercase with at least 1 digit
 
-
 <br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>
 
 ### 2. LOGIN  
@@ -36,6 +35,6 @@ User may access Fetch’s capability through the navigation menu:<br/>
 <br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>
 
 ### 3. CALENDAR
-<img align="left" src="https://github.com/MooncakeMonster/FetchProject/blob/master/app/src/main/res/images/calendar.jpg" width="300"><br/><br/><br/>
+<img align="left" src="https://github.com/MooncakeMonster/FetchProject/blob/master/app/src/main/res/images/calendar.jpg" width="300"><br/><br/><br/><br/><br/>
 
-The circles under each date to show the number of events that day (the colours are chosen by the user when they create event). There is a list of events under the calendar to show the event details for the selected date. Users can double tap on the date to create a new event. Users can also tap the row of list to view or edit the selected event.
+ The circles under each date to show the number of events that day (the colours are chosen by the user when they create event). There is a list of events under the calendar to show the event details for the selected date. Users can double tap on the date to create a new event. Users can also tap the row of list to view or edit the selected event.

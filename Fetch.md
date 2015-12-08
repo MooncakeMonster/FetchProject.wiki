@@ -15,7 +15,7 @@ This app allows users to input appointment, set recurring events (birthdays, ann
 <img align="left" src="https://github.com/MooncakeMonster/FetchProject/blob/master/app/src/main/res/images/login.jpg" width="300"><br/><br/><br/><br/><br/><br/><br/><br/>
  Users can login to Fetch by entering their username and password.
 
-<br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>
+<br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>
 
 ### 3. NAVIGATION MENU
 -
@@ -83,7 +83,7 @@ User may access Fetch’s capability through the navigation menu:<br/>
 
  Users will be able to receive notification alerts from Fetch.
 
-<br/><br/><br/><br/><br/><br/><br/><br/><br/>
+<br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>
 
 ### 10. NOTIFICATION LIST
 -
@@ -91,7 +91,7 @@ User may access Fetch’s capability through the navigation menu:<br/>
 
  Users will be able to receive notification for accepted or pending friend request, response or request for voting event, confirm date and time of event and confirm attendance of the event.
 
-<br/><br/><br/><br/><br/><br/><br/><br/><br/>
+<br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>
 
 ### 11. VOTING REQUEST
 -
@@ -119,7 +119,7 @@ _Can make it button_ to show the list of participants that had selected this opt
 _Cannot make it_ button to show the list of participants that did not select this option</br>
 _Reject voting_ button to show the list of participants that has rejected voting.</br>
 
-<br/><br/><br/><br/><br/><br/><br/>
+<br/><br/><br/><br/><br/><br/><br/><br/>
 
 ### 14. CONFIRM DATE AND TIME
 -
